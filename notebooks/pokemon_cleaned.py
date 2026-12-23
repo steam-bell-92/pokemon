@@ -20,7 +20,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 import plotly.express as px
 
-DATA_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "W1_Pokemon.csv"
+DATA_PATH = Path(__file__).resolve().parents[1] / "data" / "W1_Pokemon.csv"
 
 """### 2) Read the csv file and assign it to a variable ."""
 

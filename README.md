@@ -12,7 +12,7 @@ The goal is to understand how Pokemon attributes such as HP, Attack, Defense, Sp
 
 Source: Kaggle Pokemon with stats dataset.
 
-Dataset file used in this repository: `data/raw/W1_Pokemon.csv`.
+Dataset file used in this repository: `data/W1_Pokemon.csv`.
 
 ## Technologies Used
 
@@ -24,9 +24,8 @@ Dataset file used in this repository: `data/raw/W1_Pokemon.csv`.
 
 ## Project Structure
 
-- `data/raw/` stores the source dataset.
-- `notebooks/` contains the cleaned analysis notebook.
-- `src/` contains the Python analysis script.
+- `data/` stores the source dataset.
+- `notebooks/` contains the cleaned analysis notebook & Python analysis script.
 - `images/` stores project images and exported visual assets.
 - `README.md` documents the project.
 - `requirements.txt` lists the Python dependencies used by the analysis.
